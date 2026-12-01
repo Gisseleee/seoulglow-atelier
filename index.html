@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Boilerplate web con estructura HTML5 semántica y Flexbox centrado en ilustración y maquillaje de alta gama estilo coreano.">
+    <meta name="keywords" content="K-Beauty, Maquillaje Alta Gama, Ilustración, HTML5, CSS3, Flexbox, Boilerplate">
+    <meta name="author" content="Gissela">
+    <title>Seoulglow Atelier | Ilustración &amp; K-Beauty</title>
+
+    <!-- Font Awesome CDN para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Hoja de estilos propia -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- CABECERA SEMÁNTICA -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="#inicio" class="logo">
+                <i class="fa-solid fa-sparkles"></i>
+                <span>SEOUL<strong>GLOW</strong> ATELIER</span>
+            </a>
+
+            <!-- MENÚ CON INTERACCIONES CSS3 -->
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="menu-list">
+                    <li class="menu-item"><a href="#inicio" class="menu-link active">Inicio</a></li>
+                    <li class="menu-item has-dropdown">
+                        <a href="#coleccion" class="menu-link">Colección <i class="fa-solid fa-chevron-down icon-small"></i></a>
+                        <ul class="dropdown">
+                            <li><a href="#articulos">Cushions &amp; Base Glow</a></li>
+                            <li><a href="#articulos">Tintas &amp; Lip Gloss</a></li>
+                            <li><a href="#articulos">Ilustraciones Editorial</a></li>
+                        </ul>
+                    </li>
+                    <li class="menu-item"><a href="#articulos" class="menu-link">Galería</a></li>
+                    <li class="menu-item"><a href="#contacto" class="menu-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main id="inicio" class="site-main">
+
+        <!-- SECCIÓN HERO -->
+        <section class="hero-section">
+            <div class="container hero-content">
+                <span class="badge">Edición Seúl · Ilustración &amp; High-End K-Beauty</span>
+                <h1>Luz de porcelana y trazo delicado<br>en cada detalle.</h1>
+                <p>Una propuesta visual inspirada en la cosmética coreana de alta gama, las texturas jugosas y la ilustración editorial contemporánea.</p>
+                <div class="hero-actions">
+                    <a href="#articulos" class="btn-primary">Ver ilustraciones</a>
+                    <a href="#info" class="btn-secondary">Explorar notas <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTENEDOR DE COLUMNAS FLEXBOX (Artículos + Aside) -->
+        <div class="container content-layout" id="articulos">
+
+            <!-- SECCIÓN DE ARTÍCULOS REPETIDOS -->
+            <section class="articles-section">
+                <header class="section-header">
+                    <h2>Estudios Visuales &amp; Looks</h2>
+                    <p>Bocetos, acabados luminosos y armonías de color inspiradas en Seúl.</p>
+                </header>
+
+                <div class="articles-grid">
+                    <!-- Artículo 1 -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=80" alt="Selección de cosméticos y maquillaje en tonos rosados y neutros sobre superficie clara">
+                        </div>
+                        <div class="card-body">
+                            <span class="card-tag">Glass Skin</span>
+                            <h3>Acabado luminoso y textura sedosa</h3>
+                            <p>Estudio cromático de bases ligeras, brillos sutiles y reflejos nacarados pensados para una piel fresca sin saturación.</p>
+                            <a href="#" class="card-link">Ver lámina <i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Artículo 2 -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=800&q=80" alt="Brochas y productos de maquillaje dispuestos con estética limpia y luminosa">
+                        </div>
+                        <div class="card-body">
+                            <span class="card-tag">Ilustración</span>
+                            <h3>Trazos finos y rubor de acuarela</h3>
+                            <p>Composición inspirada en ilustraciones de moda coreana con transiciones suaves en tonos melocotón, rosa pétalo y malva.</p>
+                            <a href="#" class="card-link">Ver lámina <i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Artículo 3 -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80" alt="Paleta y detalles de maquillaje con tonos suaves y acabados elegantes">
+                        </div>
+                        <div class="card-body">
+                            <span class="card-tag">Editorial</span>
+                            <h3>Labios jugosos y tonos *syrup*</h3>
+                            <p>Exploración de brillos transparentes, tintas suaves y contrastes delicados que realzan la expresión con naturalidad.</p>
+                            <a href="#" class="card-link">Ver lámina <i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- Artículo 4 -->
+                    <article class="card">
+                        <div class="card-image">
+                            <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=800&q=80" alt="Frascos minimalistas de cuidado y belleza sobre fondo claro elegante">
+                        </div>
+                        <div class="card-body">
+                            <span class="card-tag">Packaging</span>
+                            <h3>Envases minimalistas de alta gama</h3>
+                            <p>Proporciones limpias, tapas pulidas y etiquetas discretas que convierten el ritual diario en un objeto de colección.</p>
+                            <a href="#" class="card-link">Ver lámina <i class="fa-solid fa-angle-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- BARRA LATERAL (ASIDE) -->
+            <aside class="sidebar" id="info">
+                <div class="widget">
+                    <h3>Concepto del Atelier</h3>
+                    <p>Un espacio de inspiración visual que une ilustración suave, luz limpia y estética de maquillaje coreano sofisticado.</p>
+                </div>
+
+                <div class="widget">
+                    <h3>Estilos &amp; Temas</h3>
+                    <ul class="category-list">
+                        <li><a href="#"><span>Dewy &amp; Glass Skin</span> <span>(10)</span></a></li>
+                        <li><a href="#"><span>Ilustración *Soft Line*</span> <span>(07)</span></a></li>
+                        <li><a href="#"><span>Rubores &amp; Tintas</span> <span>(06)</span></a></li>
+                        <li><a href="#"><span>Minimal Packaging</span> <span>(05)</span></a></li>
+                    </ul>
+                </div>
+
+                <div class="widget highlight-widget">
+                    <i class="fa-solid fa-palette widget-icon"></i>
+                    <h3>Guía Estética IA</h3>
+                    <p>Revisa <code>design.md</code> para mantener la paleta y tipografía al ampliar esta plantilla.</p>
+                </div>
+            </aside>
+
+        </div>
+    </main>
+
+    <!-- PIE DE PÁGINA SEMÁNTICO -->
+    <footer class="site-footer" id="contacto">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <p>&copy; 2026 Seoulglow Atelier. Todos los derechos reservados.</p>
+                <p class="footer-sub">Maquetación con HTML5 Semántico &amp; CSS3 Flexbox.</p>
+            </div>
+
+            <!-- ICONOS DE REDES SOCIALES -->
+            <div class="social-links">
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" aria-label="Pinterest">
+                    <i class="fa-brands fa-pinterest-p"></i>
+                </a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                    <i class="fa-brands fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ELEMENTO FIJO EN LA ESQUINA INFERIOR DERECHA -->
+    <a href="#inicio" class="fixed-action-btn" title="Volver arriba" aria-label="Volver arriba">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+</body>
+</html>
